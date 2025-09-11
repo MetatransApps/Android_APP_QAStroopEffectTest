@@ -82,24 +82,6 @@ public class Activity_Question extends org.metatrans.commons.questionnaire.main.
 	}
 
 
-	/*@Override
-	protected Class<? extends Activity_Base> getActivityClass_Result() {
-		return Activity_Result.class;
-	}*/
-	
-	
-	@Override
-	public UserSettings getUserSettings() {
-		UserSettings settings = (UserSettings) StorageUtils.readStorage(this, UserSettings.FILE_NAME_USER_SETTINGS);
-		if (settings == null) {
-			settings = new UserSettings();
-			StorageUtils.writeStore(this, UserSettings.FILE_NAME_USER_SETTINGS, settings);
-			settings = (UserSettings) StorageUtils.readStorage(this, UserSettings.FILE_NAME_USER_SETTINGS);
-		}
-		return settings;
-	}
-
-
 	@Override
 	public void onResume() {
 

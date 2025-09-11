@@ -21,6 +21,7 @@ public class Activity_Result extends org.metatrans.commons.questionnaire.main.Ac
 	
 	@Override
 	protected String getModeName() {
+
 		return getString(ConfigurationUtils_Mode.getInstance().getConfigByID(getUserSettings().modeID).getName());
 	}
 	
@@ -29,17 +30,5 @@ public class Activity_Result extends org.metatrans.commons.questionnaire.main.Ac
 	protected int getBackgroundImageID() {
 		boolean left_handed = (getResources().getConfiguration().orientation == Configuration.ORIENTATION_LANDSCAPE);
 		return left_handed ? R.drawable.ic_colours_tube : R.drawable.ic_colours_tube;
-	}
-	
-	
-	@Override
-	public UserSettings getUserSettings() {
-		UserSettings settings = (UserSettings) StorageUtils.readStorage(this, UserSettings.FILE_NAME_USER_SETTINGS);
-		if (settings == null) {
-			settings = new UserSettings();
-			StorageUtils.writeStore(this, UserSettings.FILE_NAME_USER_SETTINGS, settings);
-			settings = (UserSettings) StorageUtils.readStorage(this, UserSettings.FILE_NAME_USER_SETTINGS);
-		}
-		return settings;
 	}
 }
