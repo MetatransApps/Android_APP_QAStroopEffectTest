@@ -47,7 +47,7 @@ public class Activity_Question extends org.metatrans.commons.questionnaire.main.
 
 		IConfigurationColours coloursCfg = ConfigurationUtils_Colours.getConfigByID(getUserSettings().uiColoursID);
 
-		View_Question view = new View_Question(this, coloursCfg, getGameData());
+		View_Question view = new View_Question_Stroop(this, coloursCfg, getGameData());
 
 		view.setId(VIEW_ID);
 
