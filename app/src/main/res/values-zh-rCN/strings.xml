@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">看词义，选颜色</string>
+    <string name="mode_colours_desc">理解词语的含义，点击颜色正确的按钮</string>
+    <string name="mode_words_name">看颜色，选词义</string>
+    <string name="mode_words_desc">识别颜色，点击含义正确的按钮</string>
+
+    <string name="ec_colour_red">红色</string>
+    <string name="ec_colour_orange">橙色</string>
+    <string name="ec_colour_yellow">黄色</string>
+    <string name="ec_colour_green">绿色</string>
+    <string name="ec_colour_blue">蓝色</string>
+    <string name="ec_colour_indigo">紫色</string>
+    <string name="ec_colour_violet">粉色</string>
+
+</resources>

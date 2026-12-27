@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Kaikki oikein: Tunnista väri, valitse merkitys</string>
+    <string name="achievement_title_correct_getmeaning">Kaikki oikein: Lue merkitys, valitse väri</string>
+
+    <string name="achievement_desc_correct_getcolor">Vastasit oikein kaikkiin kysymyksiin tilassa Tunnista väri, valitse merkitys</string>
+    <string name="achievement_desc_correct_getmeaning">Vastasit oikein kaikkiin kysymyksiin tilassa Lue merkitys, valitse väri</string>
+
+</resources>

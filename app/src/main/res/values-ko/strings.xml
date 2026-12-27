@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">의미 보고 색 고르기</string>
+    <string name="mode_colours_desc">단어의 의미를 파악하고 올바른 색의 버튼을 누르세요</string>
+    <string name="mode_words_name">색 보고 의미 고르기</string>
+    <string name="mode_words_desc">색을 알아보고 올바른 의미의 버튼을 누르세요</string>
+
+    <string name="ec_colour_red">빨강</string>
+    <string name="ec_colour_orange">주황</string>
+    <string name="ec_colour_yellow">노랑</string>
+    <string name="ec_colour_green">초록</string>
+    <string name="ec_colour_blue">파랑</string>
+    <string name="ec_colour_indigo">보라</string>
+    <string name="ec_colour_violet">분홍</string>
+
+</resources>

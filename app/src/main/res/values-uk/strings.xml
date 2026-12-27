@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Зрозумій значення, обери колір</string>
+    <string name="mode_colours_desc">Зрозумій значення слова й натисни кнопку з правильним кольором</string>
+    <string name="mode_words_name">Розпізнай колір, обери значення</string>
+    <string name="mode_words_desc">Розпізнай колір і натисни кнопку з правильним значенням</string>
+
+    <string name="ec_colour_red">Червоний</string>
+    <string name="ec_colour_orange">Помаранчевий</string>
+    <string name="ec_colour_yellow">Жовтий</string>
+    <string name="ec_colour_green">Зелений</string>
+    <string name="ec_colour_blue">Синій</string>
+    <string name="ec_colour_indigo">Фіолетовий</string>
+    <string name="ec_colour_violet">Рожевий</string>
+
+</resources>

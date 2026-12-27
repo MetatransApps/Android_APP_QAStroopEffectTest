@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">“रंग पहचानें, अर्थ चुनें” में सभी उत्तर सही</string>
+    <string name="achievement_title_correct_getmeaning">“अर्थ पहचानें, रंग चुनें” में सभी उत्तर सही</string>
+
+    <string name="achievement_desc_correct_getcolor">आपने “रंग पहचानें, अर्थ चुनें” मोड में सभी प्रश्नों के सही उत्तर दिए</string>
+    <string name="achievement_desc_correct_getmeaning">आपने “अर्थ पहचानें, रंग चुनें” मोड में सभी प्रश्नों के सही उत्तर दिए</string>
+
+</resources>

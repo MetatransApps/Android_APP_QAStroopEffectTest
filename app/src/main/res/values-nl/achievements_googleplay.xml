@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Alles goed in Kleur zien, betekenis kiezen</string>
+    <string name="achievement_title_correct_getmeaning">Alles goed in Betekenis lezen, kleur kiezen</string>
+
+    <string name="achievement_desc_correct_getcolor">Je hebt alle vragen in de modus Kleur zien, betekenis kiezen goed beantwoord</string>
+    <string name="achievement_desc_correct_getmeaning">Je hebt alle vragen in de modus Betekenis lezen, kleur kiezen goed beantwoord</string>
+
+</resources>

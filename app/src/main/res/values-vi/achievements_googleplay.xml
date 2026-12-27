@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Đúng hết ở chế độ Nhận màu, chọn nghĩa</string>
+    <string name="achievement_title_correct_getmeaning">Đúng hết ở chế độ Hiểu nghĩa, chọn màu</string>
+
+    <string name="achievement_desc_correct_getcolor">Bạn đã trả lời đúng tất cả câu hỏi ở chế độ Nhận màu, chọn nghĩa</string>
+    <string name="achievement_desc_correct_getmeaning">Bạn đã trả lời đúng tất cả câu hỏi ở chế độ Hiểu nghĩa, chọn màu</string>
+
+</resources>

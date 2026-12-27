@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">اقرأ المعنى، اختر اللون</string>
+    <string name="mode_colours_desc">افهم معنى الكلمة واضغط على الزر ذي اللون الصحيح</string>
+    <string name="mode_words_name">تعرّف على اللون، اختر المعنى</string>
+    <string name="mode_words_desc">تعرّف على اللون واضغط على الزر ذي المعنى الصحيح</string>
+
+    <string name="ec_colour_red">أحمر</string>
+    <string name="ec_colour_orange">برتقالي</string>
+    <string name="ec_colour_yellow">أصفر</string>
+    <string name="ec_colour_green">أخضر</string>
+    <string name="ec_colour_blue">أزرق</string>
+    <string name="ec_colour_indigo">بنفسجي</string>
+    <string name="ec_colour_violet">وردي</string>
+
+</resources>

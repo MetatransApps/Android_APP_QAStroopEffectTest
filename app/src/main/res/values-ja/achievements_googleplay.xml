@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">「色を見て意味を選ぶ」で全問正解</string>
+    <string name="achievement_title_correct_getmeaning">「意味を見て色を選ぶ」で全問正解</string>
+
+    <string name="achievement_desc_correct_getcolor">「色を見て意味を選ぶ」モードですべての問題に正解しました</string>
+    <string name="achievement_desc_correct_getmeaning">「意味を見て色を選ぶ」モードですべての問題に正解しました</string>
+
+</resources>

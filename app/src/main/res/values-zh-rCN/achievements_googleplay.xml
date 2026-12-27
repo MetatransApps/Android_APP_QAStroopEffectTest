@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">“看颜色，选词义”全部答对</string>
+    <string name="achievement_title_correct_getmeaning">“看词义，选颜色”全部答对</string>
+
+    <string name="achievement_desc_correct_getcolor">你在“看颜色，选词义”模式中答对了所有题目</string>
+    <string name="achievement_desc_correct_getmeaning">你在“看词义，选颜色”模式中答对了所有题目</string>
+
+</resources>

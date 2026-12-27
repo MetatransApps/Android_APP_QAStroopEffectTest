@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">ดูความหมาย เลือกสี</string>
+    <string name="mode_colours_desc">ทำความเข้าใจความหมายของคำ แล้วกดปุ่มที่มีสีถูกต้อง</string>
+    <string name="mode_words_name">ดูสี เลือกความหมาย</string>
+    <string name="mode_words_desc">ระบุสี แล้วกดปุ่มที่มีความหมายถูกต้อง</string>
+
+    <string name="ec_colour_red">แดง</string>
+    <string name="ec_colour_orange">ส้ม</string>
+    <string name="ec_colour_yellow">เหลือง</string>
+    <string name="ec_colour_green">เขียว</string>
+    <string name="ec_colour_blue">น้ำเงิน</string>
+    <string name="ec_colour_indigo">ม่วง</string>
+    <string name="ec_colour_violet">ชมพู</string>
+
+</resources>

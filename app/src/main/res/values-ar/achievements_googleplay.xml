@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">كل الإجابات صحيحة في «تعرّف على اللون، اختر المعنى»</string>
+    <string name="achievement_title_correct_getmeaning">كل الإجابات صحيحة في «اقرأ المعنى، اختر اللون»</string>
+
+    <string name="achievement_desc_correct_getcolor">أجبت إجابة صحيحة عن جميع الأسئلة في وضع «تعرّف على اللون، اختر المعنى»</string>
+    <string name="achievement_desc_correct_getmeaning">أجبت إجابة صحيحة عن جميع الأسئلة في وضع «اقرأ المعنى، اختر اللون»</string>
+
+</resources>

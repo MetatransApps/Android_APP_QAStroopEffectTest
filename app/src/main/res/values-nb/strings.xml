@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Les betydningen, velg farge</string>
+    <string name="mode_colours_desc">Forstå betydningen og trykk på knappen med riktig farge</string>
+    <string name="mode_words_name">Se fargen, velg betydning</string>
+    <string name="mode_words_desc">Gjenkjenn fargen og trykk på knappen med riktig betydning</string>
+
+    <string name="ec_colour_red">Rød</string>
+    <string name="ec_colour_orange">Oransje</string>
+    <string name="ec_colour_yellow">Gul</string>
+    <string name="ec_colour_green">Grønn</string>
+    <string name="ec_colour_blue">Blå</string>
+    <string name="ec_colour_indigo">Lilla</string>
+    <string name="ec_colour_violet">Rosa</string>
+
+</resources>

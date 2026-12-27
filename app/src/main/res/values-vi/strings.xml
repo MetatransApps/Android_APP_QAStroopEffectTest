@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Hiểu nghĩa, chọn màu</string>
+    <string name="mode_colours_desc">Hiểu nghĩa của từ và nhấn vào nút có màu đúng</string>
+    <string name="mode_words_name">Nhận màu, chọn nghĩa</string>
+    <string name="mode_words_desc">Nhận biết màu sắc và nhấn vào nút có nghĩa đúng</string>
+
+    <string name="ec_colour_red">Đỏ</string>
+    <string name="ec_colour_orange">Cam</string>
+    <string name="ec_colour_yellow">Vàng</string>
+    <string name="ec_colour_green">Xanh lá</string>
+    <string name="ec_colour_blue">Xanh dương</string>
+    <string name="ec_colour_indigo">Tím</string>
+    <string name="ec_colour_violet">Hồng</string>
+
+</resources>

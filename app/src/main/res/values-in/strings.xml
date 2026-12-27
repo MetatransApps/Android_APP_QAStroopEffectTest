@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Pahami Arti, Pilih Warna</string>
+    <string name="mode_colours_desc">Pahami arti kata dan ketuk tombol dengan warna yang benar</string>
+    <string name="mode_words_name">Kenali Warna, Pilih Arti</string>
+    <string name="mode_words_desc">Kenali warnanya dan ketuk tombol dengan arti yang benar</string>
+
+    <string name="ec_colour_red">Merah</string>
+    <string name="ec_colour_orange">Oranye</string>
+    <string name="ec_colour_yellow">Kuning</string>
+    <string name="ec_colour_green">Hijau</string>
+    <string name="ec_colour_blue">Biru</string>
+    <string name="ec_colour_indigo">Ungu</string>
+    <string name="ec_colour_violet">Merah Muda</string>
+
+</resources>

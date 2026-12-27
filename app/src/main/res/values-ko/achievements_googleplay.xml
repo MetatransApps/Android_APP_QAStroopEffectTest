@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">“색 보고 의미 고르기” 전부 정답</string>
+    <string name="achievement_title_correct_getmeaning">“의미 보고 색 고르기” 전부 정답</string>
+
+    <string name="achievement_desc_correct_getcolor">“색 보고 의미 고르기” 모드에서 모든 문제를 맞혔습니다</string>
+    <string name="achievement_desc_correct_getmeaning">“의미 보고 색 고르기” 모드에서 모든 문제를 맞혔습니다</string>
+
+</resources>

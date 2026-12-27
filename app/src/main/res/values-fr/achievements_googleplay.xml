@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Sans faute en mode Voir la couleur, choisir le sens</string>
+    <string name="achievement_title_correct_getmeaning">Sans faute en mode Lire le sens, choisir la couleur</string>
+
+    <string name="achievement_desc_correct_getcolor">Vous avez répondu correctement à toutes les questions du mode Voir la couleur, choisir le sens</string>
+    <string name="achievement_desc_correct_getmeaning">Vous avez répondu correctement à toutes les questions du mode Lire le sens, choisir la couleur</string>
+
+</resources>

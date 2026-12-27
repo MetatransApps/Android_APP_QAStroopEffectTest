@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Semua Benar di Kenali Warna, Pilih Arti</string>
+    <string name="achievement_title_correct_getmeaning">Semua Benar di Pahami Arti, Pilih Warna</string>
+
+    <string name="achievement_desc_correct_getcolor">Kamu menjawab semua pertanyaan dengan benar di mode Kenali Warna, Pilih Arti</string>
+    <string name="achievement_desc_correct_getmeaning">Kamu menjawab semua pertanyaan dengan benar di mode Pahami Arti, Pilih Warna</string>
+
+</resources>

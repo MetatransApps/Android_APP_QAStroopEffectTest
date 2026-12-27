@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">ตอบถูกทั้งหมดในโหมด “ดูสี เลือกความหมาย”</string>
+    <string name="achievement_title_correct_getmeaning">ตอบถูกทั้งหมดในโหมด “ดูความหมาย เลือกสี”</string>
+
+    <string name="achievement_desc_correct_getcolor">คุณตอบถูกทุกข้อในโหมด “ดูสี เลือกความหมาย”</string>
+    <string name="achievement_desc_correct_getmeaning">คุณตอบถูกทุกข้อในโหมด “ดูความหมาย เลือกสี”</string>
+
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">意味を見て色を選ぶ</string>
+    <string name="mode_colours_desc">単語の意味を理解し、正しい色のボタンを押してください</string>
+    <string name="mode_words_name">色を見て意味を選ぶ</string>
+    <string name="mode_words_desc">色を見分けて、正しい意味のボタンを押してください</string>
+
+    <string name="ec_colour_red">赤</string>
+    <string name="ec_colour_orange">オレンジ</string>
+    <string name="ec_colour_yellow">黄色</string>
+    <string name="ec_colour_green">緑</string>
+    <string name="ec_colour_blue">青</string>
+    <string name="ec_colour_indigo">紫</string>
+    <string name="ec_colour_violet">ピンク</string>
+
+</resources>

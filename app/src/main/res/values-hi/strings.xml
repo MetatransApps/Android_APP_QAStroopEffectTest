@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">अर्थ पहचानें, रंग चुनें</string>
+    <string name="mode_colours_desc">शब्द का अर्थ समझें और सही रंग वाला बटन दबाएँ</string>
+    <string name="mode_words_name">रंग पहचानें, अर्थ चुनें</string>
+    <string name="mode_words_desc">रंग पहचानें और सही अर्थ वाला बटन दबाएँ</string>
+
+    <string name="ec_colour_red">लाल</string>
+    <string name="ec_colour_orange">नारंगी</string>
+    <string name="ec_colour_yellow">पीला</string>
+    <string name="ec_colour_green">हरा</string>
+    <string name="ec_colour_blue">नीला</string>
+    <string name="ec_colour_indigo">बैंगनी</string>
+    <string name="ec_colour_violet">गुलाबी</string>
+
+</resources>

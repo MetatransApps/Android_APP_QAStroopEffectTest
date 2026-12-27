@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Betekenis lezen, kleur kiezen</string>
+    <string name="mode_colours_desc">Begrijp de betekenis en tik op de knop met de juiste kleur</string>
+    <string name="mode_words_name">Kleur zien, betekenis kiezen</string>
+    <string name="mode_words_desc">Herken de kleur en tik op de knop met de juiste betekenis</string>
+
+    <string name="ec_colour_red">Rood</string>
+    <string name="ec_colour_orange">Oranje</string>
+    <string name="ec_colour_yellow">Geel</string>
+    <string name="ec_colour_green">Groen</string>
+    <string name="ec_colour_blue">Blauw</string>
+    <string name="ec_colour_indigo">Paars</string>
+    <string name="ec_colour_violet">Roze</string>
+
+</resources>

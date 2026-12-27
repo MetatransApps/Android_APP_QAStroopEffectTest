@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Усе правильно в режимі «Розпізнай колір, обери значення»</string>
+    <string name="achievement_title_correct_getmeaning">Усе правильно в режимі «Зрозумій значення, обери колір»</string>
+
+    <string name="achievement_desc_correct_getcolor">Ви правильно відповіли на всі запитання в режимі «Розпізнай колір, обери значення»</string>
+    <string name="achievement_desc_correct_getmeaning">Ви правильно відповіли на всі запитання в режимі «Зрозумій значення, обери колір»</string>
+
+</resources>

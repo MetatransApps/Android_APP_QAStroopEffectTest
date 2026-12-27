@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Lue merkitys, valitse väri</string>
+    <string name="mode_colours_desc">Ymmärrä sanan merkitys ja napauta oikean väristä painiketta</string>
+    <string name="mode_words_name">Tunnista väri, valitse merkitys</string>
+    <string name="mode_words_desc">Tunnista väri ja napauta painiketta, jossa on oikea merkitys</string>
+
+    <string name="ec_colour_red">Punainen</string>
+    <string name="ec_colour_orange">Oranssi</string>
+    <string name="ec_colour_yellow">Keltainen</string>
+    <string name="ec_colour_green">Vihreä</string>
+    <string name="ec_colour_blue">Sininen</string>
+    <string name="ec_colour_indigo">Violetti</string>
+    <string name="ec_colour_violet">Pinkki</string>
+
+</resources>

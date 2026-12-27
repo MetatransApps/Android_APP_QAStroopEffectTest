@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">看字義，選顏色</string>
+    <string name="mode_colours_desc">理解詞語的意思，點選顏色正確的按鈕</string>
+    <string name="mode_words_name">看顏色，選字義</string>
+    <string name="mode_words_desc">辨識顏色，點選意思正確的按鈕</string>
+
+    <string name="ec_colour_red">紅色</string>
+    <string name="ec_colour_orange">橙色</string>
+    <string name="ec_colour_yellow">黃色</string>
+    <string name="ec_colour_green">綠色</string>
+    <string name="ec_colour_blue">藍色</string>
+    <string name="ec_colour_indigo">紫色</string>
+    <string name="ec_colour_violet">粉紅色</string>
+
+</resources>

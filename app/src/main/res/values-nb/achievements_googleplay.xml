@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="achievement_title_correct_getcolor">Alt riktig i Se fargen, velg betydning</string>
+    <string name="achievement_title_correct_getmeaning">Alt riktig i Les betydningen, velg farge</string>
+
+    <string name="achievement_desc_correct_getcolor">Du svarte riktig på alle spørsmålene i modusen Se fargen, velg betydning</string>
+    <string name="achievement_desc_correct_getmeaning">Du svarte riktig på alle spørsmålene i modusen Les betydningen, velg farge</string>
+
+</resources>

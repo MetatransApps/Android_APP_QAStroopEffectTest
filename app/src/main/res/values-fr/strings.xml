@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mode_colours_name">Lire le sens, choisir la couleur</string>
+    <string name="mode_colours_desc">Comprenez le sens du mot et touchez le bouton de la bonne couleur</string>
+    <string name="mode_words_name">Voir la couleur, choisir le sens</string>
+    <string name="mode_words_desc">Reconnaissez la couleur et touchez le bouton dont le sens est correct</string>
+
+    <string name="ec_colour_red">Rouge</string>
+    <string name="ec_colour_orange">Orange</string>
+    <string name="ec_colour_yellow">Jaune</string>
+    <string name="ec_colour_green">Vert</string>
+    <string name="ec_colour_blue">Bleu</string>
+    <string name="ec_colour_indigo">Violet</string>
+    <string name="ec_colour_violet">Rose</string>
+
+</resources>
