@@ -9,12 +9,6 @@
     <string name="achievement_desc_correct_getmeaning">Hai risposto correttamente a tutte le domande nella modalità Ottieni Significato, Scegli Colore</string>
 
     
-	<string name="achievement_id_invite_3_friends">CgkIiebopN8YEAIQAw</string>
-    <string name="achievement_id_stop_pieces">CgkIiebopN8YEAIQBA</string>
-    <string name="achievement_id_change_colours">CgkIiebopN8YEAIQBQ</string>
-    <string name="achievement_id_change_mode">CgkIiebopN8YEAIQBg</string>
-    <string name="achievement_id_correct_getcolor">CgkIiebopN8YEAIQBw</string>
- 	<string name="achievement_id_correct_getmeaning">CgkIiebopN8YEAIQCA</string>
     
  	
 	<integer name="achievement_score_invite_3_friends">15</integer>

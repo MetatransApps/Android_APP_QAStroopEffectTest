@@ -10,12 +10,12 @@
     <string name="achievement_desc_correct_getmeaning">You answered correctly on all questions in Get Meaning, Put Color mode</string>
     
     
-	<string name="achievement_id_invite_3_friends">CgkIiebopN8YEAIQAw</string>
-    <string name="achievement_id_stop_pieces">CgkIiebopN8YEAIQBA</string>
-    <string name="achievement_id_change_colours">CgkIiebopN8YEAIQBQ</string>
-    <string name="achievement_id_change_mode">CgkIiebopN8YEAIQBg</string>
-    <string name="achievement_id_correct_getcolor">CgkIiebopN8YEAIQBw</string>
- 	<string name="achievement_id_correct_getmeaning">CgkIiebopN8YEAIQCA</string>
+	<string name="achievement_id_invite_3_friends" translatable="false">CgkIiebopN8YEAIQAw</string>
+    <string name="achievement_id_stop_pieces" translatable="false">CgkIiebopN8YEAIQBA</string>
+    <string name="achievement_id_change_colours" translatable="false">CgkIiebopN8YEAIQBQ</string>
+    <string name="achievement_id_change_mode" translatable="false">CgkIiebopN8YEAIQBg</string>
+    <string name="achievement_id_correct_getcolor" translatable="false">CgkIiebopN8YEAIQBw</string>
+ 	<string name="achievement_id_correct_getmeaning" translatable="false">CgkIiebopN8YEAIQCA</string>
     
  	
 	<integer name="achievement_score_invite_3_friends">15</integer>
