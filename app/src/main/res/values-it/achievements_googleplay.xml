@@ -2,11 +2,11 @@
 <resources>
 
 
-    <string name="achievement_title_correct_getcolor">Tutto Corretto in Ottieni Colore, Scegli Significato</string>
-    <string name="achievement_title_correct_getmeaning">Tutto Corretto in Ottieni Significato, Scegli Colore</string>
+    <string name="achievement_title_correct_getcolor">Tutto corretto in «Riconosci il colore, scegli il significato»</string>
+    <string name="achievement_title_correct_getmeaning">Tutto corretto in «Leggi il significato, scegli il colore»</string>
 
-    <string name="achievement_desc_correct_getcolor">Hai risposto correttamente a tutte le domande nella modalità Ottieni Colore, Scegli Significato</string>
-    <string name="achievement_desc_correct_getmeaning">Hai risposto correttamente a tutte le domande nella modalità Ottieni Significato, Scegli Colore</string>
+    <string name="achievement_desc_correct_getcolor">Hai risposto correttamente a tutte le domande della modalità «Riconosci il colore, scegli il significato»</string>
+    <string name="achievement_desc_correct_getmeaning">Hai risposto correttamente a tutte le domande della modalità «Leggi il significato, scegli il colore»</string>
 
     
     

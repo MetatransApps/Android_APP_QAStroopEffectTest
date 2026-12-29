@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 	
-    <string name="mode_colours_name">بدانید، قرار دهید رنگ</string>
-    <string name="mode_colours_desc">درک معنا و کلیک بر روی دکمه با رنگ صحیح</string>
-    <string name="mode_words_name">دریافت رنگ، به معنی</string>
-    <string name="mode_words_desc">رنگ را شناسایی کرده و روی دکمه با معنای صحیح کلیک کنید</string>
+    <string name="mode_colours_name">معنا را بخوان، رنگ را انتخاب کن</string>
+    <string name="mode_colours_desc">معنای کلمه را بفهم و دکمه‌ای با رنگ درست را بزن</string>
+    <string name="mode_words_name">رنگ را تشخیص بده، معنا را انتخاب کن</string>
+    <string name="mode_words_desc">رنگ را تشخیص بده و دکمه‌ای با معنای درست را بزن</string>
     
-    <string name="ec_colour_red">سرخ</string>
+    <string name="ec_colour_red">قرمز</string>
     <string name="ec_colour_orange">نارنجی</string>
-    <string name="ec_colour_yellow">رنگ زرد</string>
+    <string name="ec_colour_yellow">زرد</string>
     <string name="ec_colour_green">سبز</string>
     <string name="ec_colour_blue">آبی</string>
-    <string name="ec_colour_indigo">رنگ بنفش</string>
-    <string name="ec_colour_violet">رنگ صورتی</string>
+    <string name="ec_colour_indigo">بنفش</string>
+    <string name="ec_colour_violet">صورتی</string>
     
 </resources>

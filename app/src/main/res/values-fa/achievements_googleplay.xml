@@ -2,11 +2,11 @@
 <resources>
     
     
-    <string name="achievement_title_correct_getcolor">همه درست در دریافت رنگ، به معنای</string>
-    <string name="achievement_title_correct_getmeaning">همه صحیح در بدان معناست، رنگ را بگذار</string>
+    <string name="achievement_title_correct_getcolor">همه درست در «رنگ را تشخیص بده، معنا را انتخاب کن»</string>
+    <string name="achievement_title_correct_getmeaning">همه درست در «معنا را بخوان، رنگ را انتخاب کن»</string>
     
-    <string name="achievement_desc_correct_getcolor">شما به درستی در تمام سوالات در دریافت رنگ، حالت معنی اشاره </string>
-    <string name="achievement_desc_correct_getmeaning">شما به طور صحیح در تمام سوالات در دریافت معنی، حالت رنگ قرار داده اید</string>
+    <string name="achievement_desc_correct_getcolor">به همهٔ پرسش‌های حالت «رنگ را تشخیص بده، معنا را انتخاب کن» درست پاسخ دادی</string>
+    <string name="achievement_desc_correct_getmeaning">به همهٔ پرسش‌های حالت «معنا را بخوان، رنگ را انتخاب کن» درست پاسخ دادی</string>
     
     
 </resources>

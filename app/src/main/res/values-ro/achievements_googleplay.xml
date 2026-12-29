@@ -2,11 +2,11 @@
 <resources>
 
 
-    <string name="achievement_title_correct_getcolor">Toate corecte în modul Obține Culoare, Alege Semnificație</string>
-    <string name="achievement_title_correct_getmeaning">Toate corecte în modul Obține Semnificație, Alege Culoare</string>
+    <string name="achievement_title_correct_getcolor">Toate corecte în modul „Recunoaște culoarea, alege semnificația”</string>
+    <string name="achievement_title_correct_getmeaning">Toate corecte în modul „Citește semnificația, alege culoarea”</string>
 
-    <string name="achievement_desc_correct_getcolor">Ai răspuns corect la toate întrebările din modul Obține Culoare, Alege Semnificație</string>
-    <string name="achievement_desc_correct_getmeaning">Ai răspuns corect la toate întrebările din modul Obține Semnificație, Alege Culoare</string>
+    <string name="achievement_desc_correct_getcolor">Ai răspuns corect la toate întrebările din modul „Recunoaște culoarea, alege semnificația”</string>
+    <string name="achievement_desc_correct_getmeaning">Ai răspuns corect la toate întrebările din modul „Citește semnificația, alege culoarea”</string>
 
     
     

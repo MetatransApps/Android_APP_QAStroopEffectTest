@@ -2,11 +2,11 @@
 <resources>
 
 
-    <string name="achievement_title_correct_getcolor">Tudo Certo em Obter Cor, Escolher Significado</string>
-    <string name="achievement_title_correct_getmeaning">Tudo Certo em Obter Significado, Escolher Cor</string>
+    <string name="achievement_title_correct_getcolor">Tudo certo em “Reconheça a cor, escolha o significado”</string>
+    <string name="achievement_title_correct_getmeaning">Tudo certo em “Leia o significado, escolha a cor”</string>
 
-    <string name="achievement_desc_correct_getcolor">Você respondeu corretamente a todas as perguntas no modo Obter Cor, Escolher Significado</string>
-    <string name="achievement_desc_correct_getmeaning">Você respondeu corretamente a todas as perguntas no modo Obter Significado, Escolher Cor</string>
+    <string name="achievement_desc_correct_getcolor">Você respondeu corretamente a todas as perguntas do modo “Reconheça a cor, escolha o significado”</string>
+    <string name="achievement_desc_correct_getmeaning">Você respondeu corretamente a todas as perguntas do modo “Leia o significado, escolha a cor”</string>
     
     
  	

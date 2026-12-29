@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
      
-    <string name="mode_colours_name">Получить Значение, Поставьте Цвет</string>
-    <string name="mode_colours_desc">Понять смыслом и нажмите кнопку с правой цвета</string>
-    <string name="mode_words_name">Получить Цвета, Поставьте Значение</string>
-    <string name="mode_words_desc">Признать цвет и нажмите на кнопку с правильным смыслом</string>
+    <string name="mode_colours_name">Прочитай слово, выбери цвет</string>
+    <string name="mode_colours_desc">Пойми значение слова и нажми кнопку нужного цвета</string>
+    <string name="mode_words_name">Узнай цвет, выбери слово</string>
+    <string name="mode_words_desc">Определи цвет и нажми кнопку с правильным значением</string>
     
     <string name="ec_colour_red">Красный</string>
     <string name="ec_colour_orange">Оранжевый</string>

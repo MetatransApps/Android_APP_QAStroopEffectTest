@@ -45,7 +45,7 @@ public class Activity_Menu_Main extends org.metatrans.commons.questionnaire.menu
 			
 			@Override
 			public String getDescription_String() {
-				return getString(R.string.label_current) + ": " + getString(ConfigurationUtils_Mode.getInstance().getConfigByID(Application_Base.getInstance().getUserSettings().modeID).getName());
+				return getString(org.metatrans.commons.R.string.label_current_value, getString(ConfigurationUtils_Mode.getInstance().getConfigByID(Application_Base.getInstance().getUserSettings().modeID).getName()));
 			}
 			
 			@Override

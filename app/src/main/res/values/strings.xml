@@ -4,7 +4,7 @@
     <string name="mode_colours_name">Get Meaning, Put Color</string>
     <string name="mode_colours_desc">Understand the meaning and click the button with the correct color</string>
     <string name="mode_words_name">Get Color, Put Meaning</string>
-    <string name="mode_words_desc">Recognize the colour and click the button with the correct meaning</string>
+    <string name="mode_words_desc">Recognize the color and click the button with the correct meaning</string>
     
     <string name="ec_colour_red">Red</string>
     <string name="ec_colour_orange">Orange</string>

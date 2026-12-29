@@ -2,11 +2,11 @@
 <resources>
 
 
-    <string name="achievement_title_correct_getcolor">Renk Al, Anlam Seç Modunda Tümünü Doğru Yaptın</string>
-    <string name="achievement_title_correct_getmeaning">Anlam Al, Renk Seç Modunda Tümünü Doğru Yaptın</string>
+    <string name="achievement_title_correct_getcolor">“Rengi tanı, anlamı seç” modunda hepsi doğru</string>
+    <string name="achievement_title_correct_getmeaning">“Anlamı oku, rengi seç” modunda hepsi doğru</string>
 
-    <string name="achievement_desc_correct_getcolor">Renk Al, Anlam Seç modunda tüm sorulara doğru cevap verdiniz</string>
-    <string name="achievement_desc_correct_getmeaning">Anlam Al, Renk Seç modunda tüm sorulara doğru cevap verdiniz</string>
+    <string name="achievement_desc_correct_getcolor">“Rengi tanı, anlamı seç” modunda tüm sorulara doğru cevap verdin</string>
+    <string name="achievement_desc_correct_getmeaning">“Anlamı oku, rengi seç” modunda tüm sorulara doğru cevap verdin</string>
 
     
     

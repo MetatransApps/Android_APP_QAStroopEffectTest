@@ -2,11 +2,11 @@
 <resources>
 
 
-    <string name="achievement_title_correct_getcolor">Wszystkie poprawne w Trybie Pobierz Kolor, Wybierz Znaczenie</string>
-    <string name="achievement_title_correct_getmeaning">Wszystkie poprawne w Trybie Pobierz Znaczenie, Wybierz Kolor</string>
+    <string name="achievement_title_correct_getcolor">Wszystko poprawnie w trybie „Rozpoznaj kolor, wybierz znaczenie”</string>
+    <string name="achievement_title_correct_getmeaning">Wszystko poprawnie w trybie „Przeczytaj znaczenie, wybierz kolor”</string>
 
-    <string name="achievement_desc_correct_getcolor">Odpowiedziałeś poprawnie na wszystkie pytania w trybie Pobierz Kolor, Wybierz Znaczenie</string>
-    <string name="achievement_desc_correct_getmeaning">Odpowiedziałeś poprawnie na wszystkie pytania w trybie Pobierz Znaczenie, Wybierz Kolor</string>
+    <string name="achievement_desc_correct_getcolor">Wszystkie odpowiedzi w trybie „Rozpoznaj kolor, wybierz znaczenie” były poprawne</string>
+    <string name="achievement_desc_correct_getmeaning">Wszystkie odpowiedzi w trybie „Przeczytaj znaczenie, wybierz kolor” były poprawne</string>
 
     
     
